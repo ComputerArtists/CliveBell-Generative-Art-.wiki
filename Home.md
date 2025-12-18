@@ -38,7 +38,6 @@ Du kannst die Skizze direkt in der Processing IDE ausführen oder online über d
 ## Anpassung
 Alle wichtigen Parameter sind oben in der Datei definiert:
 
-```java
 float noiseScale = 0.005;      // Größe der Noise-Details
 float timeSpeed = 0.001;       // Geschwindigkeit der Veränderung
 int blobCount = 12;            // Anzahl der Blobs
